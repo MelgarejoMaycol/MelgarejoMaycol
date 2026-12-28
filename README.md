@@ -6,7 +6,7 @@ Desarrollo aplicaciones web y móviles, desde la interfaz y la integración de A
 
 Colombia · Disponible para oportunidades Frontend, Backend y Full Stack · Preferencia por trabajo remoto.
 
-[Portafolio](https://melgarejomaycol.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/maycol-melgarejo-a59bb9322/) · [Contacto](mailto:mfmelgarejo04@gmail.com)
+[Portafolio](https://melgarejomaycol.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/maycolmelgarejo/) · [Contacto](mailto:mfmelgarejo04@gmail.com)
 
 ## Experiencia en desarrollo de software
 
